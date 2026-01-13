@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+numpy
+requests
+sentence-transformers
+deep-translator
+pydantic
+torch
+langdetect
+google-generativeai
+python-dotenv
+bytez
